@@ -643,7 +643,7 @@ function buildActions(benefits: BenefitResult[], moves: Move[], today: string): 
 				account: b.account,
 				cardName: b.cardName,
 				title: `Book through the channel for the ${b.name}`,
-				detail: `${b.channel} You paid for stays at ${ex.join(', ')} another way. Hotel credits on different cards compete for the same stays.`,
+				detail: `${b.channel} You booked with ${ex.join(', ')} another way. Credits on different cards compete for the same bookings.`,
 				valueCents: opportunity,
 				ongoing: true,
 				merchants: ex,
